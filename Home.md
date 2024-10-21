@@ -1,4 +1,4 @@
-### Welcome to the Space Engineers Defection wiki!
+# Welcome to the Space Engineers Defection wiki!
 
 ***
 
