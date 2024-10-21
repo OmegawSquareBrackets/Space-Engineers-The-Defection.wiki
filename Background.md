@@ -1,1 +1,7 @@
-The Defection arose from the 
+The Defection is a fringe group originally formed from members and ships within the LKF 'Darkside' Fleet. The faction came into existence as a result of a disillusionment of the methods and actions by the Lunar Kolony's high command during the war between TFK and REC, particularly around the usage of the vessel: "Tribute of Sol", a Tribunal Class command cruiser scaled up for use as a generation ship for project Hyperion.
+
+The organisation's leadership initially consisted solely of the 'Vice Admiral', the leader former leader of the Darkside fleet who began the Defection, however as the faction spread out and organised itself, as well as joining up with defectors from other factions, a council was formed consisting of fellow revolutionary leaders from these uprisings.
+
+The Defection is mainly built up around the Tribute of Sol fleet (the home-fleet revolved around the stolen vessel) however several other cells exist with other fleets spread across the system. The largest is the obviously the main LKF Defection, however a great portion also derives from the 'Terran' and 'TFK Legacy' Defections who work in a decentralised structure performing sabotage, disruption and espionage in the shadows whilst the home-fleet focuses on the open conflict against the larger factions.
+
+As well as disruption and open warfare, there are also cells dedicated to recruiting and spreading counterpropaganda to the people of the system.
