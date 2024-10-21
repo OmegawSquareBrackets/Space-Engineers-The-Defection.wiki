@@ -7,4 +7,4 @@ This Wiki denotes all information and lore based around the Defection faction wi
 
 ------
 
-![](https://imgur.com/4JCQw8L.gif)
+![](https://imgur.com/VGlipRD.gif)
