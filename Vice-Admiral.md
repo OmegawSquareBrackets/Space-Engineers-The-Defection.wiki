@@ -1,0 +1,3 @@
+### The Vice Admiral
+
+The Vice Admiral is the founder of the first defection group, in LKF. His defection came about as a result of the shadow council in charge of [Project Hyperion](Project-Hyperion) deciding that the Tribute of Sol should be used war against the system rather than for exploring the Hyperion System. This leads to him stealing the vessel and beginning a war against the LKF and REC to wipe them from the system before they destroy all humanity.
