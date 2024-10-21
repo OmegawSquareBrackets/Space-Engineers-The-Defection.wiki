@@ -1,21 +1,30 @@
 ### [Defection Lore Repository](https://github.com/OmegawSquareBrackets/Space-Engineers-The-Defection/wiki)
 
-* **Notable Items **
+* **Primary Items **
 
      * [Background](Background)
-     * [Fleets](Fleets)
-     *
-
-* **Ships**
+     * [Timeline](Draft-Timeline)
      * [The Tribute of Sol](Tribute-of-Sol)
-     * [Defection Support Vessel](DFN-Support-Vessel)
-     * [Defection Siege Frigate](DFN-Siege-Frigate)
-     * [Defection Strike Fighter](DFN-Strike-Fighter)
-     * [Defection Alto](DFN-Alto)
 
-* **Personnel**
+* **Faction Structure**
+     * [The Council](Defection-Council)
+     * [The Fleets](Defection-Fleets)
+     * [The Cells](Defection-Cells)
+
+* **Characters**
      * [The Vice Admiral](Vice-Admiral)
      * [Starhunters Wife](Starhunters-Wife)
 
-* **Misc**
-     * [Draft Timeline](Draft-Timeline)
+* **Vessels**
+     * [Tribunal-II Class](Tribunal-Class)
+     * [Morgen MKI-X Class](Morgen-Class)
+     * [Firestorm Class](Firestorm-Class)
+     * [Alto MKV-X Class](Alto-Class)
+
+* **Notable Events**
+     * [Raid of Darkside Station](Raid-of-Darkside-Station) 
+     * [The Belt War](LKF-DFN-Belt-War)
+
+* **Miscellaneous Entries**
+     * [Project Hyperion](Project-Hyperion)
+     * [Infinite Mass Drive](IM-Drive)
